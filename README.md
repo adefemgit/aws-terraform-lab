@@ -24,9 +24,9 @@ environments/   dev and prod, using the same modules with different settings
 
 ## Progress
 
-- [ ] State bucket
-- [ ] VPC and subnets
-- [ ] Security groups
+- [x] State bucket
+- [x] VPC and subnets
+- [x] Security groups
 - [ ] Bastion and app server
 - [ ] Load balancer
 - [ ] Database
