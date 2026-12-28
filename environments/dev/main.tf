@@ -10,3 +10,12 @@ module "vpc" {
   private_subnet_cidrs  = ["10.0.11.0/24", "10.0.12.0/24"]
   database_subnet_cidrs = ["10.0.21.0/24", "10.0.22.0/24"]
 }
+
+
+module "security" {
+  source = "../../modules/security"
+
+  name             = "dev"
+  vpc_id           = module.vpc.vpc_id
+  ssh_allowed_cidr = var.ssh_allowed_cidr
+}
