@@ -9,3 +9,19 @@ variable "vpc_cidr" {
   type        = string
 
 }
+
+
+variable "public_subnet_cidrs" {
+  description = "CIDR blocks for public subnets, one per AZ"
+  type        = list(string)
+}
+
+variable "private_subnet_cidrs" {
+  description = "CIDR blocks for private (app) subnets, one per AZ"
+  type        = list(string)
+}
+
+variable "database_subnet_cidrs" {
+  description = "CIDR blocks for database subnets, one per AZ"
+  type        = list(string)
+}
